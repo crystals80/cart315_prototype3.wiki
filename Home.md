@@ -9,8 +9,6 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
     <li>Did the countdown timer stress you out? Did it make you rush?</li> 
     <li>Is the game too hard for an escape room/labyrinth theme?</li>
     <li>What do you think of the instructions? Were they clear and motivating to get it done before the time runs out?</li></ol> 
-
-*If the player did decide to aim for a specific potion
   
   ## <b>Playtesting Notes</b>  
   
