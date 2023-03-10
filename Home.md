@@ -33,8 +33,7 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
   
   <ul><li>Read instructions, look around and click on doors to explore</li>
       <li>"It seems to be a maze...okay...cool, does the colour on the doors mean something?"</li>
-      <li>Try to figure out the one-way labyrinth path by going back to the yellow and green doors (see if it did anything different each time or maybe it teleported her elsewhere but she didn't noticed → not true but I appreciate her effort), meaning stuck in the loop for a while</li>
-      <li></li></ul>
+      <li>Try to figure out the one-way labyrinth path by going back to the yellow and green doors (see if it did anything different each time or maybe it teleported her elsewhere but she didn't noticed → not true but I appreciate her effort), meaning stuck in the loop for a while</li</ul>
 
   <b>Q&A</b>
 
@@ -44,12 +43,12 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
       <li>Instructions were clear and it was enticing to finish fast. Else, I would get caught by something horrendous, so it seems haha</li></ol>
 
   <b>Comments:</b> 
-  <ul><em>The black door is tricky to find, maybe try to make the corner get there wider so players can notice it</em>
-      <em>I suggest dropping some hints in the instructions (e.g.: look around or explore) to incite the players to scan the environment</em></ul>
+  <ul><em><li>The black door is tricky to find, maybe try to make the corner get there wider so players can notice it</li>
+      <li>I suggest dropping some hints in the instructions (e.g.: look around or explore) to incite the players to scan the environment</li></em></ul>
 
   ### <b>Player 3: Max</b>
   
-  <ul><li></li>
+  <ul><li>Found the black door immediately but no reaction towards it, and later forgot about it</li>
       <li></li>
       <li></li>
       <li></li></ul>
@@ -62,13 +61,11 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
       <li></li></ol>
 
   <b>Comments:</b> 
-  <ul><em></em>
-      <em></em>
-      <em></em>
-      <em></em>
-      <em></em>
-      <em></em>
-      <em></em></ul>
+  <ul><em><li>MOtHer?! I must not get caught!!</li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li></em></ul>
 
   ### <b>Player 4:</b>
   
