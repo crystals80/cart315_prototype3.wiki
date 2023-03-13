@@ -49,28 +49,28 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
   ### <b>Player 3: Max</b>
   
   <ul><li>Found the black door immediately but no reaction towards it, and later forgot about it</li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+      <li>Click on doors to interact</li>
+      <li>Find connection between colours of the doors (based on my previous prototypes)</li>
+      <li>Found the hidden white shape that I intended to hide one of the doors and tried to touch it to see if it triggers anything and it did due to collider being too close</li></ul>
 
   <b>Q&A</b>
 
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
+  <ol><li>The teleportation aspect is a cool mechanic. I like how it would make a player feels disoriented by switching scenes but that's the whole point about teleporting here and there. Talking about confusion, I would say that the one-way hall and that green door teleporting the player back to the middle of that one-way hall is confusing, at first since you're not sure if you're back to the start of that hall or not but I like it, very confusing and it makes it tedious, having to run all the way back to the end to take the right turn.</li>
+      <li>The countdown timer did indeed stressed me out, especially when I got this Mother entity coming to get me haha! So yes, it did make me rush.</li>
+      <li>No, I don't think so because there's just enough space for the player to explore on their own since it's a labyrinth/maze theme. I think it's perfect for a sense of challenge and confusion.</li>
+      <li>The instructions were very clear and quite motivating since I HAD TO GET OUT OF THERE haha</li></ol>
 
   <b>Comments:</b> 
   <ul><em><li>MOtHer?! I must not get caught!!</li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul>
+      <li>Ohh! The doors have the same colours as your previous games! I wonder what they mean...</li>
+      <li>Oh shoot! There's a timer! Aaahh, gotta find the exit before Mother finds me...[later on] Oh, the timer didn't work, phew haha</li>
+      <li>I think you should make the space leading to the corridor of the black door wider. For example, try to play with the perspective to give a more apparent hint because it was really discreet. Though if you are inclining more towards the riddle side of the labyrinth-themed game, then this harder and more dicreet level of complexity, go for it! But I do recommend some hints so that it won't be too difficult!</li>
+      <li>The yellow door works only at certain position? Maybe you should look into its collider and the green door too</li></em></ul>
 
-  ### <b>Player 4:</b>
+  ### <b>Player 4: Jessica</b>
   
-  <ul><li></li>
-      <li></li>
+  <ul><li>Doesn't look around for clues or instructions at first</li>
+      <li>Went for the green door of the one-way hall too many times, as though she didn't understnad that it led to the same hall</li>
       <li></li>
       <li></li></ul>
 
@@ -82,14 +82,40 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
       <li></li></ol>
 
   <b>Comments:</b> 
-  <ul><em></em></ul>
+  <ul><em><li>I already like the colours, very bright and heavenly, yet at the same time eerie</li>
+      <li>Running is a good idea for the game. Else, I think it would be too difficult to beat the timer</li>
+      <li>I think an eerie or divine/heavenly/soft audio would intensify the mood. Either one is good</li>
+      <li>I think adding a pop-up message before entering the door would incite doubt to the players, making reevaluaong their choices. That would actually be more intriguing in a challenging way</li>
+      <li>You could establish different levels with day and night</li>
+      <li>Since the time limit did not work, it made me think of how the broad daylight can gradually disappears and fade into nighttime and that's an indication for Mother to slowly creep out of hiding and chase the player</li>
+      <li>Ooh, to keep up with the cool-creepy vibes, you can add floating objects, not necessarily something you would pick up. Maybe glowing too haha</li></em></ul>
 
-  ### <b>Player 5:</b>
+  ### <b>Player 5: Felicia</b>
   
-  <ul><li></li>
-      <li></li>
-      <li></li>
+  <ul><li>Look around, read instructions and observe/explore surrounding</li>
+      <li>Adaptative to the environment aka she catches on quicklier than previous players</li>
+      <li>She is the 1st playtester to explore the 2 red twins door</li>
       <li></li></ul>
+
+  <b>Q&A</b>
+
+  <ol><li>Not at all, but if you doean confusing as in falling prey to the maze and not remember where I passed by then yes.</li>
+      <li>I didn't notice the timer, maybe have it in a different colour haha</li>
+      <li>The game isn't too hard, but I do think hints are a must sicne it's close to a riddle-type of game</li>
+      <li>Instructions were clear but I was too concentrated on findind the right door and finding my way to make my escape haha</li></ol>
+
+  <b>Comments:</b> 
+  <ul><em><li>Is the red colour means the wrong path?</li>
+      <li>Did I go this way before?? Oh no, I'm now a victim of the maze haha</li>
+      <li>Fun to explore despite the confusing effect of the maze</li>
+      <li>Indication through hints would be much easier to notice the secret path to the exit door (black door)</li></em></ul>
+
+  ### <b>Player 6: Alex</b>
+  
+  <ul><li>Read instructions but didn't really look around before diving straight into the maze</li>
+      <li>Got tricked by the back side of the red doors and by the green door of the one-way hall</li>
+      <li>Missed the (hidden) green door in the maze hall but later found it thanks to teleportation but never knew where it was exactly</li>
+      <li>2nd playtester to explore the twin doors hall</li></ul>
 
   <b>Q&A</b>
 
@@ -99,4 +125,9 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
       <li></li></ol>
 
   <b>Comments:</b> 
-  <ul><em></em></ul>
+  <ul><em><li>Teleportation is a cool mechanic</li>
+      <li>I like the tricks and deceiving traps. I also like the option to be able to teleport back to the same location. So not a new location to ever door</li>
+      <li>Is there a connection between the colours of the doors? (Not really, they are there to make you think that there are some meanings and clues but in reality, they just serve as teleporting devices)</li>
+      <li>"Sometimes it's simpler than it should be" This is an interesting concept you laid down for this game. I like it. Very deceptive.</li></em></ul>
+
+  *He is a very agile and fast player. Completed the game in 2-3 min without finding the black door 
