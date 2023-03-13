@@ -70,16 +70,14 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
   ### <b>Player 4: Jessica</b>
   
   <ul><li>Doesn't look around for clues or instructions at first</li>
-      <li>Went for the green door of the one-way hall too many times, as though she didn't understnad that it led to the same hall</li>
-      <li></li>
-      <li></li></ul>
+      <li>Went for the green door of the one-way hall too many times, as though she didn't understand that it led to the same hall</li></ul>
 
   <b>Q&A</b>
 
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
+  <ol><li>Not confusing at all, it was fun having to try to figure out the new locations</li>
+      <li>I didn't notice the timer at all haha</li>
+      <li>The game wasn't hard as it speaks for itself after a moment of exploration</li>
+      <li>I didn't really paid attention to the other instructions giving context to the game. I just went for the doors after reading the main instruction "Find your way out!"</li></ol>
 
   <b>Comments:</b> 
   <ul><em><li>I already like the colours, very bright and heavenly, yet at the same time eerie</li>
@@ -119,10 +117,11 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
 
   <b>Q&A</b>
 
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
+  <ol><li>The game from the beginning sort of prepared me to be ready for a riddle type of game. So in a way, it was kinda confusing but I would understand why it was confusing</li>
+      <li>I did notice the timer but it didn’t stress me out till I had 30 seconds left</li>
+      <li>The game was difficult, just enough to be challenging. 
+In fact, you should add more elements to make it more amusing and challenging like some kind of jump scares (gosh Alex and his horror games)</li>
+      <li>Clear intructions, though I never thought that the door was right behind me, due to the perspective I was instoduced to the game but I like the trickery aspect</li></ol>
 
   <b>Comments:</b> 
   <ul><em><li>Teleportation is a cool mechanic</li>
@@ -148,4 +147,9 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
     <li>Create levels?</li> 
     <li>Make paths in various different sizes</li></ul>
 
-  ## <b>What did I learn?</b> 
+  ## <b>What did I learn?</b>
+
+I was surprised at the fact that everyone was doing so well. Maybe because this prototype works better than my previous prototypes but they all knew where to go and didn't have much trouble in interacting with the teleporting doors. I was also surprised that many would try to associate the colours of the doors to some sort of clue or meaning. I guessed that is something playtesters would do if they are to play this game for the first time. But I unconsciously just added coloured doors here and there proportionally so the colours don't repeat but I never thought of colour associations in this way. It must have slipped my mind.
+
+Overall, I learned that the prototype has made most of the playtesters to fall into the labyrinth trap and reach for one of the doors, rather than exploring the entrance hall carefully for hidden clues, this reaction is normal considering that I put the first controller faced right in front of the doors. If I had placed it side ways, it would have had different results and outcomes. That said, I conclude that whether I had more clues/hints inciting players to examine the entrance hall better to find the secret passage, it would have not change their impulse to go for the doors and fall for the trap that the exit door maybe be at the end of the labyrinth aka all the way at the end of where they started.
+ 
