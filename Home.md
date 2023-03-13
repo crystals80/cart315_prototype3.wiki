@@ -130,4 +130,22 @@ By presenting to the player a timed escape-room-and-labyrinth game, if I hide th
       <li>Is there a connection between the colours of the doors? (Not really, they are there to make you think that there are some meanings and clues but in reality, they just serve as teleporting devices)</li>
       <li>"Sometimes it's simpler than it should be" This is an interesting concept you laid down for this game. I like it. Very deceptive.</li></em></ul>
 
-  *He is a very agile and fast player. Completed the game in 2-3 min without finding the black door 
+  *He is a very agile and fast player. Completed the game in 2-3 min without finding the black door
+
+  ### <b>Common Issues<b>
+
+  <ul><li>Timer did not function, did not stopped at 0 and continued to negative integers</li> 
+    <li>Secret path was too narrow, discreet</li> 
+    <li>Not enough hints to find the secret path</li>
+      <li>Colliders did not function properly (in the 1st half of playtesting cuz I fixed afterward to get a better feedback</li></ul>
+
+  ### <b>Suggestions or Improvements to make<b>
+  
+  <ul><li>Make the game challenging without a countdown timer, rather a day/night timer</li> 
+    <li>Fix timer issue</li> 
+    <li>Add hints (e.g.: arrows pointing discreetly at the secret path, more context in the instructions or clues/instructions left in the maze</li>
+    <li>Make colliders bigger and put it more in front of the doors so teleportation is guaranteed</li> 
+    <li>Create levels?</li> 
+    <li>Make paths in various different sizes</li></ul>
+
+  ## <b>What did I learn?</b> 
